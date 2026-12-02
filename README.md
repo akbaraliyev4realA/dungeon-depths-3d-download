@@ -2,8 +2,6 @@
 
 A first-person dungeon crawler for Windows, written in pure Java 17. The 3D view is drawn by its own raycaster, with no game engine. Pick a Warrior, Mage or Rogue, fight your way down five floors and defeat the Bone Tyrant.
 
-![First-person view with a skeleton and the hero's dagger](images/first-person.png)
-
 ## Download and play
 
 **[Download the latest version](https://github.com/akbaraliyev4realA/dungeon-depths-3d-download/releases/latest)** and pick one file:
@@ -35,15 +33,11 @@ On first launch, create an account (an email and a password of at least 10 chara
 | M | Full map |
 | Esc | Pause |
 
-![Choose your hero](images/heroes.png)
-
 - **Warrior:** strong and sturdy. Power Strike hits for double damage and stuns.
 - **Mage:** fragile but powerful. Firebolt hits up to 4 tiles away and sets the target on fire.
 - **Rogue:** fast, with many critical hits. Backstab hits for triple damage and poisons.
 
 If you die on floor 2 or deeper, you can restart from floor 1 and keep your records, or start over everything.
-
-![Floor 2 with the HUD and minimap](images/floor-2-hud.png)
 
 ## About
 
