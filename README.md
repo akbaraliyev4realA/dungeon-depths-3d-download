@@ -1,4 +1,4 @@
-# Dungeon Depths 3D
+﻿# Dungeon Depths 3D
 
 A first-person dungeon crawler for Windows, written in pure Java 17. The 3D view is drawn by its own raycaster, with no game engine. Pick a Warrior, Mage or Rogue, fight your way down five floors and defeat the Bone Tyrant.
 
@@ -6,7 +6,7 @@ A first-person dungeon crawler for Windows, written in pure Java 17. The 3D view
 
 ## Download and play
 
-**[Download the latest version](../../releases/latest)** and pick one file:
+**[Download the latest version](https://github.com/akbaraliyev4realA/dungeon-depths-3d-download/releases/latest)** and pick one file:
 
 | File | What it is |
 |---|---|
